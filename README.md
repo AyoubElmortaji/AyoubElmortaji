@@ -1,106 +1,101 @@
-<h1 align="center">Hi, I'm Ayoub ELMORTAJI 👋</h1>
+<h1 align="center">Ayoub Elmortaji</h1>
 
 <p align="center">
-  <b>Cybersecurity & Cloud Engineering student</b> · ENSAM Casablanca<br>
-  Cloud Security · AI Security & Red Teaming · SOC & DFIR · DevSecOps
+  <b>Cloud Security &amp; DevSecOps, with an attacker's mindset</b><br>
+  Final-year Cybersecurity &amp; Cloud Computing engineering student at ENSAM Casablanca, Morocco
 </p>
 
 <p align="center">
-  <a href="https://ayoub-elmortaji.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ayoub--elmortaji.vercel.app-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/ayoub-elmortaji"><img src="https://img.shields.io/badge/LinkedIn-ayoub--elmortaji-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:aelmortaji7@gmail.com"><img src="https://img.shields.io/badge/Email-aelmortaji7%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-<p align="center">
-  🎯 <b>Looking for a final-year internship (PFE) from January 2027</b> — SOC / DFIR, AI Security, Cloud Security & Infrastructure
+  <a href="https://ayoub-elmortaji.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/ayoub-elmortaji"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:aelmortaji7@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge" alt="Email"></a>
 </p>
 
 ---
 
-### 🧭 About me
+## About me
 
-- 🎓 Final-year engineering student in **Cybersecurity & Cloud Computing** at **ENSAM Casablanca**, Morocco
-- 🛡️ I like working on both sides: **building** detection and secure infrastructure, then **attacking** it to see what it misses
-- 🤖 Recent focus: **AI red teaming** — jailbreaks, prompt injection and RAG poisoning against LLM applications
-- 🔬 Currently building an **identity attack & detection lab on Microsoft Entra ID**, with custom **Sentinel / KQL** detection rules
-- 🌍 Arabic (native) · French · English
+What I enjoy most is **building**: private clouds, delivery pipelines and detection platforms, designed to be secure from the first commit. Then I attack what I built, because that is the quickest way to learn what a design misses.
 
----
+I have applied that approach to industrial systems, LLM applications and cloud infrastructure, through two internships and a home lab running on bare-metal Proxmox.
 
-### 💼 Experience
+- **Next:** 6-month final-year internship from January 2027, a security audit and penetration test of a Red Hat Satellite platform
+- **Preparing:** AWS Solutions Architect Associate and Fortinet NSE 4
+- **Open to:** Cloud Security and DevSecOps roles from summer 2027
+- **Languages:** Arabic (native), French, English
 
-**AI Red Teaming Intern** — Wana Corporate (inwi) · *Jun – Jul 2026*
-- Designed an internal RAG-based AI assistant with role-based access control
-- Ran a black-box red teaming campaign (Garak, PyRIT, DeepTeam, Promptfoo), including RAG corpus poisoning — **11+ critical vulnerabilities** found
-- Added defense in depth (Llama Prompt Guard 2 + LiteLLM AI Gateway): **attack success rate cut from 40 % to 20 %**
+## Featured projects
 
-**OT Cybersecurity Intern** — JESA S.A. · *Jul – Aug 2025*
-- Deployed a cyber-deception architecture (Purdue model, PLC/SCADA honeypots) monitored with Wazuh, Suricata and OpenCTI
-- Ran OT/SCADA penetration tests and assessed the posture against NIST SP 800-82 and IEC 62443
+### [PrivaSecOps: private cloud with GitOps and DevSecOps](https://github.com/AyoubElmortaji/Private-Cloud-Platform-GitOps-DevSecOps)
+A private cloud built from scratch: a 3-node k3s cluster on OpenStack, deployed through GitOps, with security gates on every commit and runtime threat detection.<br>
+`OpenStack` `k3s` `ArgoCD` `GitHub Actions` `Gitleaks` `Trivy` `OPA` `Falco` `Grafana`
 
----
+### [AI Threat Intelligence Platform on AWS](https://github.com/AyoubElmortaji/AI-Threat-Intelligence-Platform-on-AWS-)
+A serverless pipeline that collects indicators of compromise, enriches them with VirusTotal and MITRE ATT&CK, and delivers an AI-written PDF report. Daily triage went from **about 4 hours to under 5 minutes**.<br>
+`Lambda` `Bedrock` `DynamoDB` `VPC` `Secrets Manager`
 
-### 🚀 Featured projects
+### [SOC Platform and Attack Simulation](https://github.com/AyoubElmortaji/SOC-Platform-Attack-Simulation)
+A segmented enterprise lab tested against **15 red and blue team scenarios**, with detections mapped to MITRE ATT&CK.<br>
+`Wazuh` `Suricata` `pfSense` `Active Directory`
+
+### Ransomware-Resilient Hybrid Backup and Disaster Recovery
+A hybrid backup and recovery lab spanning on-premises Proxmox, AWS and Azure, with immutable copies protected by S3 Object Lock.<br>
+`Proxmox VE` `Proxmox Backup Server` `AWS S3` `Azure`
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🛰️ **[AI Threat Intelligence Platform](https://github.com/AyoubElmortaji/AI-Threat-Intelligence-Platform-on-AWS-)** | Serverless pipeline that collects IOCs (OTX, AbuseIPDB), enriches them with VirusTotal and MITRE ATT&CK, writes an AI analysis and delivers a PDF report — daily triage from **~4 h to under 5 min** | AWS Lambda · Bedrock · DynamoDB · VPC · Secrets Manager |
-| ☁️ **[PrivaSecOps — Private Cloud with GitOps & DevSecOps](https://github.com/AyoubElmortaji/Private-Cloud-Platform-GitOps-DevSecOps)** | Private cloud built from scratch: k3s on OpenStack, GitOps deployment, security gates on every commit, runtime threat detection | OpenStack · k3s · ArgoCD · Gitleaks · Trivy · OPA · Falco · Grafana |
-| 🔍 **[SOC Platform & Attack Simulation](https://github.com/AyoubElmortaji/SOC-Platform-Attack-Simulation)** | Segmented enterprise lab validated against **15 Red / Blue Team scenarios**, with detections mapped to MITRE ATT&CK | Wazuh · Suricata · pfSense · Active Directory |
-| 💸 **[AWS FinOps Multi-Agent System](https://github.com/AyoubElmortaji/AWS-FinOps-AI-Multi-Agent-System-with-CrewAI)** | 6 AI agents analyze AWS costs, idle resources, anomalies and tagging compliance, then send an executive PDF report to Telegram | CrewAI · boto3 · Cost Explorer · Gemini |
-| 🧱 **[WAF from scratch](https://github.com/AyoubElmortaji/Building-and-Deploying-a-WAF)** | Reverse-proxy Web Application Firewall in pure Python with 59 detection rules, tested against OWASP Juice Shop — with its bypasses documented | Python · OWASP Top 10 |
-| 🧠 **[ML Intrusion Detection System](https://github.com/AyoubElmortaji/IDS---Machine-Learning)** | Four classifiers on NSL-KDD, evaluated on the official test set to measure how well they detect **attacks never seen in training** | scikit-learn · XGBoost · Streamlit |
+| [WAF from scratch](https://github.com/AyoubElmortaji/Building-and-Deploying-a-WAF) | Reverse-proxy firewall in pure Python with 59 detection rules, tested against OWASP Juice Shop, bypasses documented | Python |
+| [AWS FinOps Multi-Agent System](https://github.com/AyoubElmortaji/AWS-FinOps-AI-Multi-Agent-System-with-CrewAI) | 6 AI agents analyze costs, idle resources, anomalies and tagging, then send an executive report | CrewAI, boto3, Gemini |
+| [ML Intrusion Detection System](https://github.com/AyoubElmortaji/IDS---Machine-Learning) | Four classifiers on NSL-KDD, evaluated on attacks never seen in training | scikit-learn, XGBoost, Streamlit |
+| [Cloud-Security](https://github.com/AyoubElmortaji/Cloud-Security) | Machine learning applied to threat detection | Python |
 
-<sub>Also: <a href="https://github.com/AyoubElmortaji/Cloud-Security">Cloud-Security</a> (ML threat detection) · <a href="https://github.com/AyoubElmortaji/FitManager">FitManager</a> (PHP / MySQL web app) · <a href="https://github.com/AyoubElmortaji/GestionnaireBudget">GestionnaireBudget</a> (Java)</sub>
+</details>
 
----
+## Experience
 
-### 🛠️ Skills & tools
+**AI Red Teaming Intern, Wana Corporate (inwi)** | Jun – Jul 2026
+- Designed an internal RAG-based AI assistant with role-based access control
+- Found **11+ critical vulnerabilities** in a black-box campaign using Garak, PyRIT, DeepTeam and Promptfoo, including RAG corpus poisoning
+- Cut the attack success rate **from 40% to 20%** with layered defenses (Llama Prompt Guard 2, LiteLLM AI Gateway)
 
-| Domain | Tools |
+**OT Cybersecurity Intern, JESA S.A.** | Jul – Aug 2025
+- Deployed a cyber-deception architecture based on the Purdue model, with PLC/SCADA honeypots monitored by Wazuh, Suricata and OpenCTI
+- Ran OT/SCADA penetration tests and assessed the security posture against NIST SP 800-82 and IEC 62443
+
+## Toolbox
+
+| Area | Tools |
 |---|---|
-| **AI Security** | Garak · PyRIT · DeepTeam · Promptfoo · Llama Prompt Guard · LiteLLM · OWASP Top 10 for LLMs |
-| **SOC & Blue Team** | Wazuh · Suricata · Splunk · ELK · OpenCTI · Atomic Red Team · MITRE ATT&CK |
-| **Offensive** | Burp Suite · OWASP ZAP · OT/SCADA pentesting · Malware analysis (FlareVM, REMnux) |
-| **Cloud** | AWS (Lambda, IAM, VPC, Bedrock, DynamoDB, GuardDuty, CloudTrail) · Oracle Cloud · OpenStack |
-| **DevSecOps & IaC** | Docker · Kubernetes (k3s) · ArgoCD · Terraform · Ansible · GitHub Actions · GitLab CI |
-| **Network** | FortiGate · pfSense · OPNsense · Check Point · IPsec / SSL VPN · SD-WAN · EVE-NG |
-| **AI & Agents** | CrewAI · Amazon Bedrock · Ollama · n8n · MCP · RAG |
-| **Languages** | Python · C · Java · PHP · SQL |
+| **Cloud and virtualization** | AWS, Azure, OpenStack, Proxmox VE |
+| **DevSecOps** | Kubernetes (k3s), Docker, Terraform, Ansible, ArgoCD, GitHub Actions, GitLab CI, Trivy, Gitleaks, OPA, Falco |
+| **Detection and response** | Wazuh, Suricata, Splunk, ELK, OpenCTI, Atomic Red Team |
+| **Offensive security** | Burp Suite, OWASP ZAP, Garak, PyRIT, Promptfoo |
+| **Network security** | FortiGate, pfSense, OPNsense, Check Point, IPsec / SSL VPN, SD-WAN |
+| **Languages** | Python, SQL, Java, C, PHP |
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
-  <img src="https://img.shields.io/badge/Wazuh-3595F7?style=flat-square&logoColor=white" alt="Wazuh">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white" alt="Fortinet">
-</p>
+## Certifications
 
----
+- **Offensive:** Certified Red Team Analyst (CRTA), CyberWarFare Labs
+- **Network:** Fortinet NSE 5, FortiSASE / SD-WAN 7.6
+- **Cloud:** AWS Certified Cloud Practitioner, AWS Cloud Security Foundations, OCI Foundations Associate
+- **Blue team:** Blue Team Junior Analyst (BTJA), TryHackMe SOC Level 1
+- **AI:** TryHackMe AI Security, Agentic AI (DeepLearning.AI), Machine Learning Specialization (Coursera)
 
-### 📜 Certifications
+## Competitions and community
 
-| Cloud | Security | AI |
-|---|---|---|
-| AWS Certified Cloud Practitioner | Fortinet NSE 5 — FortiSASE / SD-WAN 7.6 | TryHackMe AI Security |
-| AWS Cloud Security Foundations | Blue Team Junior Analyst (BTJA) | Agentic AI — DeepLearning.AI |
-| Oracle Cloud OCI Foundations Associate | TryHackMe SOC Level 1 | Machine Learning Specialization — Coursera |
-
----
-
-### 🏆 CTFs & awards
-
-- 🥈 **2nd place** — SecureIT CTF 2025, Cisco Networking Academy (Africa & Middle East)
-- 🥈 **2nd place** — MCSC V13 CTF 2026, ENSIAS (Beginner track)
-- 🏁 **Semi-finalist** — MEA & CIS NetAcad Cup 2026
-- 📈 **Top 1 %** on TryHackMe
-- 🎖️ **Excellence Award** 2025 & 2026 — Forum de l'Excellence, Hassan II University
+- **2nd place**, SecureIT CTF 2025, Cisco Networking Academy (Africa and Middle East)
+- **2nd place**, MCSC V13 CTF 2026, ENSIAS (Beginner track)
+- **Semi-finalist**, MEA & CIS NetAcad Cup 2026
+- **Top 1%** on TryHackMe
+- **Excellence Award** 2025 and 2026, Hassan II University
+- **Project lead** at The Purple HAT, cybersecurity club
 
 ---
 
 <p align="center">
-  <i>Open to PFE opportunities starting January 2027 — feel free to reach out.</i>
+  Working on cloud security or DevSecOps? <a href="https://linkedin.com/in/ayoub-elmortaji">Let's talk</a>.
 </p>
